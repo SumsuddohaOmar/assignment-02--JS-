@@ -33,32 +33,22 @@ const showDrinks = (alldrinks) => {
   alldrinks.drinks.forEach((singDrink) => {
     console.log(singDrink);
     const div = document.createElement("div");
+    div.className = "col-12 col-sm-6 col-lg-4";
     div.innerHTML = `
          <div class="card mt-3">       
-         <img src="${singDrink.strDrinkThumb}/small" class="card-img-top" alt="${singDrink.strDrink}">       
+            <img src="${singDrink.strDrinkThumb}/small" class="img-fluid card-img-top" alt="${singDrink.strDrink}">       
          <div class="card-body">         
-         <h5 
-         class="card-title">${singDrink.strDrink}
-         </h5>
-         <p class="card-text">
-         ${singDrink.strCategory}
-         </p>
-         <p class="card-text">
-         ${singDrink.strInstructions.slice(0, 50)}
-         </p>
-         <div class="d-flex justify-content-between">
-         <button type="button" class="btn-solid theme-primary btn-sm">
-         Add to Cart
-         </button>
-         <button type="button" class="btn-solid theme-secondary btn-sm">
-         Details
-         </button>
+            <h5 class="card-title">${singDrink.strDrink}</h5>
+            <p class="card-text">${singDrink.strCategory}</p>
+            <p class="card-text">${singDrink.strInstructions.slice(0, 15)}</p>
+         <div class="d-flex flex-column flex-lg-row justify-content-between">
+            <button type="button" class="btn-solid theme-primary btn-sm">Add to Cart</button>
+            <button type="button" class="btn-solid theme-secondary btn-sm">Details</button>
          </div>
          </div>     
          </div>
     `;
-    const showDrinks = document.getElementById("drinks-container");
-    showDrinks.append(div);
+    drinksContainer.append(div);
   });
 };
 
