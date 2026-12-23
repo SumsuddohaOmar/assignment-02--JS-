@@ -12,48 +12,49 @@
 <body>
     <div class="container d-flex justify-content-center">
         <div class="input-group pt-5 search-bar">
-            <input type="text" class="form-control" placeholder="Search by name or first letter"
-                aria-label="Example text with button addon" aria-describedby="button-addon">
-            <button class="btn-outline rounded-end theme-secondary input-group-btn" type="button"
-                id="button-addon">Search</button>
+            <input type="text" class="form-control" id="search-input" placeholder="Search by name or first letter">
+            <button class="btn btn-primary" type="button" id="search-button">Search</button>
         </div>
     </div>
-    <div class="container d-flex ">
-        <div class="row w-75" id="drinks-container">
 
-        </div>
-        <div class="p-5" id="drinks-cart">
-            <table class="table caption-top">
-                <caption>Total Cart : <span class="drinks-count" id="drinksCount">0</span></caption>
-                <thead>
-                    <tr>
-                        <th scope="col">SL</th>
-                        <th scope="col">Img</th>
-                        <th scope="col">Name</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">1</th>
-                        <td>Mark</td>
-                        <td>Otto</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2</th>
-                        <td>Jacob</td>
-                        <td>Thornton</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">3</th>
-                        <td>John</td>
-                        <td>Doe</td>
-                    </tr>
-                </tbody>
-            </table>
+    <div class="container py-4">
+        <div class="row flex-column-reverse flex-md-row">
+            <div class="col-md-8">
+                <h4 class="text-center text-danger d-none" id="not-found">Not found</h4>
+                <div class="row gy-2" id="drinks-container"></div>
+            </div>
+
+            <div class="col-md-4 sticky-top bg-body">
+                <table class="table caption-top sticky-top">
+                    <caption class="fw-bold text-uppercase">Total Drinks : <span
+                            class="bg-secondary px-1 rounded-2 fw-bold text-light" id="drinksCount">0</span></caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">SL</th>
+                            <th scope="col">IMG</th>
+                            <th scope="col">NAME</th>
+                        </tr>
+                    </thead>
+                    <tbody id="group-list"></tbody>
+                </table>
+            </div>
         </div>
     </div>
-    <script src="assignmnet.js"></script>
+
+    <div class="modal fade" id="details-modal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal-title"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="modal-body"></div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assignmnet.js"></script>
 </body>
 
 </html>

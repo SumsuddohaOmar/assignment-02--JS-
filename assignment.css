@@ -1,8 +1,26 @@
-.search-bar{
-    width: 50%;
-  }
+.search-bar {
+  width: 50%;
+}
+#drinksCount {
+  padding-top: 0.05em;
+  padding-bottom: 0.1em;
+}
+.group-img {
+  width: 40px;
+  height: 40px;
+}
+.hover-lift {
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
 @media (max-width: 767px) {
-  .search-bar{
+  .search-bar {
     width: 100%;
   }
 }
